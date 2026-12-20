@@ -1,0 +1,105 @@
+* {
+    background: #0f0f0f;
+    foreground: #ffffff;
+    muted: #888888;
+    background-color: transparent;
+    text-color: @foreground;
+    border-color: @foreground;
+    border-radius: 0px;
+    font: "DejaVu Sans Mono 12";
+}
+
+window {
+    location: center;
+    anchor: center;
+    width: 600px;
+    border: 2px;
+    padding: 18px;
+    background-color: @background;
+}
+
+mainbox {
+    children: [ inputbar, message, listview, mode-switcher ];
+    spacing: 12px;
+    padding: 0px;
+    border: 0px;
+}
+
+inputbar {
+    children: [ prompt, entry ];
+    spacing: 12px;
+    padding: 0px 0px 12px;
+    border: 0px 0px 1px;
+}
+
+prompt {
+    text-color: @muted;
+}
+
+entry {
+    placeholder: "Поиск…";
+    placeholder-color: @muted;
+}
+
+listview {
+    columns: 1;
+    lines: 8;
+    fixed-height: true;
+    scrollbar: false;
+    spacing: 4px;
+    border: 0px;
+}
+
+element {
+    children: [ element-text ];
+    padding: 9px 10px;
+    border: 0px;
+}
+
+element normal.normal,
+element alternate.normal,
+element normal.active,
+element alternate.active,
+element normal.urgent,
+element alternate.urgent {
+    background-color: @background;
+    text-color: @foreground;
+}
+
+element selected.normal,
+element selected.active,
+element selected.urgent {
+    background-color: @foreground;
+    text-color: @background;
+}
+
+element-text {
+    background-color: inherit;
+    text-color: inherit;
+    vertical-align: 0.5;
+}
+
+mode-switcher {
+    spacing: 8px;
+    padding: 12px 0px 0px;
+    border: 1px 0px 0px;
+}
+
+button {
+    padding: 7px 10px;
+    text-color: @muted;
+}
+
+button selected {
+    background-color: @foreground;
+    text-color: @background;
+}
+
+message {
+    padding: 8px 0px;
+    border: 0px;
+}
+
+textbox {
+    text-color: @foreground;
+}

@@ -1,0 +1,103 @@
+* {
+    font-family: "Terminus", monospace;
+    font-size: 20px;
+    font-weight: normal;
+
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+}
+
+window#waybar {
+    background: #000000;
+    color: #ffffff;
+}
+
+/* Общая полоска */
+
+.modules-left,
+.modules-center,
+.modules-right {
+    background: transparent;
+}
+
+/* Рабочие столы */
+
+#workspaces {
+    padding: 0;
+    margin: 0;
+}
+
+#workspaces button {
+    padding: 0 10px;
+    background: transparent;
+    color: #777777;
+    transition: color 0.15s ease;
+}
+
+#workspaces button:hover {
+    color: #ffffff;
+    background: #222222;
+}
+
+#workspaces button.active {
+    background: #ffffff;
+    color: #000000;
+}
+
+#workspaces button.empty {
+    color: #444444;
+}
+
+#workspaces button.urgent {
+    color: #ffffff;
+    background: #555555;
+}
+
+/* Часы */
+
+#clock {
+    padding: 0 10px;
+    color: #ffffff;
+}
+
+/* Трей */
+
+#tray {
+    padding: 0 8px;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+}
+
+/* Звук */
+
+#pulseaudio {
+    padding: 0 10px;
+    color: #ffffff;
+}
+
+#pulseaudio.muted {
+    color: #555555;
+}
+
+/* Оперативная память */
+
+#memory {
+    padding: 0 10px;
+    color: #ffffff;
+}
+
+/* Подсказки */
+tooltip,
+tooltip * {
+    font-family: "Terminus";
+    font-size: 16px;
+    background: #000000;
+    color: #ffffff;
+}

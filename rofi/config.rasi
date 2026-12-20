@@ -1,0 +1,12 @@
+
+configuration {
+    modi: "drun,run";
+    font: "DejaVu Sans Mono 12";
+    show-icons: false;
+    terminal: "foot";
+    drun-display-format: "{name}";
+    display-drun: "Приложения";
+    display-run: "Команда";
+}
+
+@theme "monochrome"

@@ -1,0 +1,86 @@
+{
+    "layer": "top",
+    "position": "bottom",
+    "height": 30,
+
+    "spacing": 0,
+
+   // "margin-top": 5,
+   // "margin-left": 5,
+   // "margin-right": 5,
+
+    "modules-left": [
+        "mango/workspaces"
+    ],
+
+    "modules-center": [
+        "clock"
+    ],
+
+    "modules-right": [
+        "memory",
+        "pulseaudio",
+        "tray"
+    ],
+
+    // ──────────────── WORKSPACES ────────────────
+
+    "mango/workspaces": {
+        "format": "{value}",
+        "format-icons": {
+            "active": "●",
+            "default": "○",
+            "empty": "·",
+            "urgent": "!"
+        },
+
+        "tag-filter": [1, 2, 3, 4, 5],
+
+        "hide-empty": false,
+        "on-click": "activate",
+        "on-click-right": "toggle"
+    },
+
+    // ────────────────── CLOCK ──────────────────
+
+    "clock": {
+        "format": "{:%I:%M | %d.%m.%Y}",
+        "tooltip": true,
+        "tooltip-format": "<tt>{calendar}</tt>",
+       "calendar": {
+          "mode": "month",
+          "format": {
+            "months": "<span color='#ffffff' font='Terminus'><b>{}</b></span>",
+            "days": "<span color='#555555' font='Terminus'>{}</span>",
+            "weekdays": "<span color='#777777' font='Terminus'><b>{}</b></span>",
+            "today": "<span color='#ffffff' font='Terminus'><b>{}</b></span>"
+          }
+      },
+      "interval": 60
+    },
+
+    // ─────────────────── TRAY ──────────────────
+
+    "tray": {
+        "icon-size": 14,
+        "spacing": 8
+    },
+
+    // ─────────────────── SOUND ─────────────────
+
+    "pulseaudio": {
+        "format": "SOUND {volume}%",
+        "format-muted": "MUTE",
+        "scroll-step": 5,
+        "tooltip": false,
+        "on-click": "pavucontrol"
+    },
+
+    // ─────────────────── MEMORY ───────────────
+
+    "memory": {
+	    "interval": 10,
+	    "format": "RAM {}%",
+	    "max-length": 10
+    }
+} 
